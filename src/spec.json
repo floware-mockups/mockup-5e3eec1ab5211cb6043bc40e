@@ -1,0 +1,315 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale per consultare le disponibilità e gestire le prenotazioni delle sale dell’ufficio comunale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale nella settimana selezionata.",
+      "metrics": [
+        {
+          "label": "Prenotazioni in settimana",
+          "value": "18"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Ore prenotate",
+          "value": "42"
+        },
+        {
+          "label": "Richieste da confermare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzatore",
+        "Motivo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00–10:00",
+          "Sala Lumo",
+          "Ufficio Vela",
+          "Pianificazione servizi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00–12:30",
+          "Sala Nubi",
+          "Ufficio Ramo",
+          "Riunione operativa",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "09:30–10:30",
+          "Sala Lumo",
+          "Ufficio Terso",
+          "Verifica attività",
+          "Da confermare"
+        ],
+        [
+          "13/05/2025",
+          "14:00–15:00",
+          "Sala Quadro",
+          "Ufficio Vela",
+          "Incontro di coordinamento",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "10:00–11:00",
+          "Sala Nubi",
+          "Ufficio Loto",
+          "Aggiornamento progetti",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "15:00–16:30",
+          "Sala Lumo",
+          "Ufficio Ramo",
+          "Laboratorio interno",
+          "Da confermare"
+        ],
+        [
+          "15/05/2025",
+          "09:00–10:00",
+          "Sala Quadro",
+          "Ufficio Terso",
+          "Riunione operativa",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "13:30–14:30",
+          "Sala Nubi",
+          "Ufficio Vela",
+          "Pianificazione servizi",
+          "Annullata"
+        ],
+        [
+          "16/05/2025",
+          "10:00–11:30",
+          "Sala Lumo",
+          "Ufficio Loto",
+          "Verifica attività",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "14:00–15:00",
+          "Sala Quadro",
+          "Ufficio Ramo",
+          "Aggiornamento progetti",
+          "Da confermare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzatore",
+        "Motivo",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-e-capacita",
+      "title": "Sale e capacità",
+      "description": "Elenco delle sale prenotabili e delle dotazioni disponibili.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "58"
+        },
+        {
+          "label": "Sale con schermo",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Edificio",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "Palazzo Riva",
+          "16",
+          "Schermo, lavagna",
+          "Lun–Ven, 08:00–17:00",
+          "Disponibile"
+        ],
+        [
+          "Sala Nubi",
+          "Palazzo Riva",
+          "12",
+          "Schermo, videoconferenza",
+          "Lun–Ven, 08:00–17:00",
+          "Disponibile"
+        ],
+        [
+          "Sala Quadro",
+          "Casa Vela",
+          "20",
+          "Lavagna, tavolo modulare",
+          "Lun–Ven, 09:00–16:30",
+          "Disponibile"
+        ],
+        [
+          "Sala Ramo",
+          "Casa Vela",
+          "10",
+          "Schermo, lavagna",
+          "Mar–Ven, 08:30–16:00",
+          "Manutenzione"
+        ],
+        [
+          "Sala Loto",
+          "Palazzo Riva",
+          "14",
+          "Videoconferenza",
+          "Lun–Ven, 08:00–17:00",
+          "Disponibile"
+        ],
+        [
+          "Sala Piana",
+          "Casa Vela",
+          "8",
+          "Tavolo modulare",
+          "Lun–Gio, 09:00–15:00",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Edificio",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti in attesa di conferma o già definite.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "4"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        },
+        {
+          "label": "Annullate questa settimana",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzatore",
+        "Motivo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "13/05/2025",
+          "09:30–10:30",
+          "Sala Lumo",
+          "Ufficio Terso",
+          "Verifica attività",
+          "Da confermare"
+        ],
+        [
+          "14/05/2025",
+          "15:00–16:30",
+          "Sala Lumo",
+          "Ufficio Ramo",
+          "Laboratorio interno",
+          "Da confermare"
+        ],
+        [
+          "15/05/2025",
+          "14:00–15:00",
+          "Sala Quadro",
+          "Ufficio Ramo",
+          "Aggiornamento progetti",
+          "Da confermare"
+        ],
+        [
+          "19/05/2025",
+          "10:00–11:00",
+          "Sala Nubi",
+          "Ufficio Loto",
+          "Riunione operativa",
+          "Da confermare"
+        ],
+        [
+          "12/05/2025",
+          "09:00–10:00",
+          "Sala Lumo",
+          "Ufficio Vela",
+          "Pianificazione servizi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "10:00–11:00",
+          "Sala Nubi",
+          "Ufficio Loto",
+          "Aggiornamento progetti",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "13:30–14:30",
+          "Sala Nubi",
+          "Ufficio Vela",
+          "Pianificazione servizi",
+          "Annullata"
+        ],
+        [
+          "16/05/2025",
+          "10:00–11:30",
+          "Sala Lumo",
+          "Ufficio Loto",
+          "Verifica attività",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Organizzatore",
+        "Motivo",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
